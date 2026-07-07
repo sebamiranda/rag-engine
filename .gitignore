@@ -1,0 +1,25 @@
+# Environment
+.env
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# ChromaDB
+vectorstore/
+
+# Data
+data/documents/
+
+# IDE
+.vscode/
+
+# Langfuse patch temp files
+*.pyc
+test_*.py
+retriever_semantic.py
+ingestion_original.py
+find_article.py
+
